@@ -9,4 +9,11 @@ struct C {
   }
 };
 
+// uncomment this line and it will crash at exit
 static C c{};
+
+int useC() {
+  C c{};
+  (void)c;
+  return state;
+}
