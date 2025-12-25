@@ -1,0 +1,7 @@
+# zig
+.zigar-cache
+.zigar-build
+zig-out
+
+# node
+node_modules
